@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+eltvenv/
+AirflowVenv/
+venv/
+
+# Secrets
+.env
+
+# Airflow local files
+airflow.db*
+logs/
+simple_auth_manager_passwords.json.generated
+# Private project details
+details.md
